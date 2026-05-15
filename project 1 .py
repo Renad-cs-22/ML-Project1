@@ -60,16 +60,7 @@ plt.title('Actual vs Predicted Diabetes Progression')
 plt.show()
 
 
-# In[ ]:
 
-
-
-
-
-# In[2]:
-
-
-677
 
 
 # In[ ]:
